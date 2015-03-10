@@ -23,7 +23,7 @@ POSTGRESQL INSTALLATION ON UBUNTU
 	sudo -i -u postgres
 	createuser --interactive
 
-	--- Type in your username here, and say yes to superuser priviledges ---
+	--- Type in your username here, and say yes to superuser privileges ---
 
 	createdb <username_you_just_typed_in>
 	exit
