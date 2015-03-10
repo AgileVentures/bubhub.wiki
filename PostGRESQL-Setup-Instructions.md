@@ -15,21 +15,28 @@ POSTGRESQL INSTALLATION ON UBUNTU
    	sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt/ codename-pgdg main" >> /etc/apt/sources.list.d/postgresql.list'
 
 3) Install PostgreSQL 9.3 using aptitude
+
 	sudo apt-get update
+
 	sudo apt-get -f install
+
 	sudo apt-get install postgresql-9.3 pgadmin3
 
 4) Assuming this all went well you will need to now set up your postgresql database
-	sudo -i -u postgres
+	
+        sudo -i -u postgres
+
 	createuser --interactive
 
 	--- Type in your username here, and say yes to superuser privileges ---
 
 	createdb <username_you_just_typed_in>
+
 	exit
 
 5) Make sure that you set everything up right
-	psql
+	
+        psql
 
 	--- As long as this doesn't give any errors it worked ---
 
