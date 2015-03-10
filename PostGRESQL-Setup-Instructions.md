@@ -35,6 +35,7 @@ POSTGRESQL INSTALLATION ON UBUNTU
 	exit
 
 5) Make sure that you set everything up right
+
 psql
 
 Note: As long as this doesn't give any errors it worked
