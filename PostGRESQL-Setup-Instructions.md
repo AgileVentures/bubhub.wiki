@@ -35,12 +35,13 @@ POSTGRESQL INSTALLATION ON UBUNTU
 	exit
 
 5) Make sure that you set everything up right
-	
-        psql
+psql
 
 	--- As long as this doesn't give any errors it worked ---
 
 6) Set up the bubhub database
 	--- From the root directory of the rails application ---
+
 	bundle exec rake db:create
+
 	bundle exec rake db:migrate
