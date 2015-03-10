@@ -10,7 +10,8 @@ POSTGRESQL INSTALLATION ON UBUNTU
 	wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -
 
    ***NOTE*** You need to replace the word "codename" in the following url with the result of the command:
-   	lsb_release -c
+   	
+        lsb_release -c
 
    	sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt/ codename-pgdg main" >> /etc/apt/sources.list.d/postgresql.list'
 
